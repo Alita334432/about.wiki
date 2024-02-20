@@ -1,1 +1,1 @@
-footer
+@ 2024 ALITA
