@@ -32,4 +32,4 @@ Social media:
 * [Telegram](https://t.me/alitagold)
 * [Twitter](https://twitter.com/ALITAGOLD)
 * [Discord](https://discord.gg/eFuwDQVvAx)
-* [YiuTube Channel](https://www.youtube.com/@AlitaGold)
+* [YouTube Channel](https://www.youtube.com/@AlitaGold)
